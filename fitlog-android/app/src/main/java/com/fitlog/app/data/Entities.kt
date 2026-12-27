@@ -278,8 +278,7 @@ fun pickLatestPerformance(
 }
 
 fun normalizeExerciseName(name: String): String {
-    return name.trim().replace(Regex("\s+"), " ")
-}
+    return name.trim().replace(Regex("\\s+"), " ")}
 
 fun exerciseNamesEqual(a: String, b: String): Boolean {
     val ru = Locale("ru")
